@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi everyone, I'm PixelBowman
 
-<!--
-**PixelBowman/PixelBowman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Enjoy the process. Web developer.
 
-Here are some ideas to get you started:
+> Hey, I'm a cloud engineer. Automating everything. Loves kayaking. Speaks Hebrew. ⌨️ 🌌
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C & Linux
+- R
+- JavaScript & React
+- TypeScript
+- C++
+- PHP
+- 🔭 Currently building a bot for personal use
+- 🌱 Learning Hungarian and Turkish
+- 🔨 Building a tool that scratches my own itch
+- 🧪 Exploring distributed systems
